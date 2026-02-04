@@ -293,27 +293,13 @@ This project is for **demonstration purposes only**. Do NOT use for:
 - Docker Compose orchestration
 - Environment configuration
 
-### Questions I Can Answer
 
-1. Why did you choose RSA-OAEP over ECDH?
-2. How would you add forward secrecy?
-3. What's the STRIDE threat model for this app?
-4. How does the server stay untrusted?
-5. What are the trade-offs of password-based encryption?
-6. How would you verify public keys?
-7. What would you change for production?
-
-## License
-
-MIT License - Free for educational and portfolio use.
 
 ## Contact
 
-[Your Name]
-[Your Email]
-[Your LinkedIn]
-[Your GitHub]
+Heinz W. Jager
+hjxger@gmail.com
+[<a href="URL"><img src="https://www.linkedin.com/in/hjxger/">LinkedIn</a> ](https://www.linkedin.com/in/hjxger/)
 
 ---
 
-**Built with security in mind, documented with honesty.**

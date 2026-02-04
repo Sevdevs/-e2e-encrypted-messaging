@@ -266,8 +266,6 @@ This project is for **demonstration purposes only**. Do NOT use for:
 - Architecture documentation
 - Honest assessment of limitations
 
-## For Recruiters
-
 ### Skills Demonstrated
 
 **Security Engineering:**
